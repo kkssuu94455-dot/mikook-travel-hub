@@ -1,5 +1,7 @@
 # 미쿡오빠 여행 꿀템 · 예약 허브
 
+**공개 주소: https://kkssuu94455-dot.github.io/mikook-travel-hub/** (GitHub Pages · main / root · HTTPS)
+
 성운 님의 인스타그램(`@mikook.oppa`) · 유튜브(미쿡오빠) · 틱톡(`@mikook.oppa`) 프로필 대표 링크로 쓰는 모바일 공개 웹페이지입니다.
 단일 `index.html`(순수 HTML/CSS, 외부 라이브러리·폰트 없음)로 GitHub Pages에서 제공됩니다.
 
